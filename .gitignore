@@ -1,0 +1,17 @@
+# Arquivos compilados do Maven
+/target/
+
+# Arquivos de log
+*.log
+
+# Arquivos do IntelliJ IDEA
+.idea/
+*.iml
+
+# Arquivos do VS Code
+.vscode/
+
+# Arquivos do Eclipse
+.classpath
+.project
+.settings/
